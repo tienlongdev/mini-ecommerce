@@ -1,0 +1,25 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/building-blocks/">
+    <Project Path="src/building-blocks/BuildingBlocks.csproj" />
+  </Folder>
+  <Folder Name="/src/gateway/">
+    <Project Path="src/gateway/Gateway.csproj" />
+  </Folder>
+  <Folder Name="/src/services/" />
+  <Folder Name="/src/services/catalog/">
+    <Project Path="src/services/catalog/CatalogService.csproj" />
+  </Folder>
+  <Folder Name="/src/services/inventory/">
+    <Project Path="src/services/inventory/InventoryService.csproj" />
+  </Folder>
+  <Folder Name="/src/services/order/">
+    <Project Path="src/services/order/OrderService.csproj" />
+  </Folder>
+  <Folder Name="/src/services/payment/">
+    <Project Path="src/services/payment/PaymentService.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OrderSagaTests.csproj" />
+  </Folder>
+</Solution>

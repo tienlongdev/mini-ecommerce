@@ -1,0 +1,39 @@
+# Build
+bin/
+obj/
+out/
+
+# Rider / VS / VSCode
+.idea/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Env
+.env
+
+# Docker
+docker-data/
+*.local
+
+# Test results
+TestResults/
+
+# Coverage
+coverage/
+*.coverage
+
+# Secrets
+appsettings.Development.json
+
+# EF migrations temp
+Migrations/*.Designer.cs
